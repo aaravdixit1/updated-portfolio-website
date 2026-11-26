@@ -33,5 +33,13 @@ Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
-# Antigravity & Agent files
+# Next.js generated types
+next-env.d.ts
+
+# Antigravity, Superdesign & Agent tool caches
 .gemini/
+.agent/
+.agents/
+.impeccable/
+.superdesign/
+skills-lock.json
