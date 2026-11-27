@@ -232,7 +232,7 @@ export default function AboutPage() {
 const experiences = [
   {
     company: "InterSec, Inc.",
-    role: "Cybersecurity & AI Intern",
+    role: "Software Engineering Intern",
     period: "Jun 2026 – Aug 2026",
     location: "Herndon, VA / Remote",
     tags: ["React", "TypeScript", "Tailwind CSS", "FastAPI", "Python", "Docker"],
@@ -270,18 +270,18 @@ const experiences = [
 const skillGroups = [
   {
     category: "Languages",
-    skills: ["Python", "TypeScript", "JavaScript", "Java", "C", "SQL", "HTML5/CSS3", "Bash"],
+    skills: ["C", "Python", "Bash", "TypeScript", "JavaScript", "Java", "SQL", "HTML/CSS"],
   },
   {
     category: "Frameworks & Backend",
-    skills: ["React", "Next.js 16", "Node.js", "Express.js", "FastAPI", "Tailwind CSS"],
+    skills: ["FastAPI", "React", "Next.js", "Node.js", "Express.js", "Tailwind CSS"],
   },
   {
     category: "Databases & AI",
-    skills: ["PostgreSQL", "Vector Databases", "pgvector", "LangChain", "OpenAI API", "RAG Pipelines"],
+    skills: ["PostgreSQL", "pgvector", "Vector Databases", "scikit-learn", "OpenAI API", "RAG Pipelines"],
   },
   {
-    category: "Developer Tools",
-    skills: ["Git", "GitHub", "Docker", "REST APIs", "Linux / Unix", "DevTools"],
+    category: "Systems & Tools",
+    skills: ["Linux", "Git", "Docker", "GDB", "Make", "Socket Programming", "CI/CD", "Postman"],
   },
 ];

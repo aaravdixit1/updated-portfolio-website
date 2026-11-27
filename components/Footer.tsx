@@ -82,9 +82,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 border-t border-border/40 pt-6 text-xs text-subtle flex flex-col sm:flex-row justify-between items-center gap-2">
-          <p>© {new Date().getFullYear()} Aarav Dixit. Built with Next.js, React, and Tailwind CSS.</p>
-          <p className="text-xs text-subtle">Clean editorial design · WCAG 2.1 AA accessible</p>
+        <div className="mt-8 border-t border-border/40 pt-6 text-xs text-subtle">
+          <p>© {new Date().getFullYear()} Aarav Dixit</p>
         </div>
       </div>
     </footer>
