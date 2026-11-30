@@ -103,9 +103,8 @@ export function HeroSplitBroadside({ project }: HeroSplitBroadsideProps) {
                 <Activity className="h-3.5 w-3.5 text-amber-400" />
                 <span>System Telemetry</span>
               </span>
-              <span className="text-emerald-400 text-[11px] flex items-center gap-1">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 inline-block animate-pulse" />
-                <span>{project.status}</span>
+              <span className="text-emerald-400 text-[11px]">
+                {project.status}
               </span>
             </div>
 

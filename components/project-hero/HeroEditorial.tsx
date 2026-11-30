@@ -20,7 +20,6 @@ export function HeroEditorial({ project }: HeroEditorialProps) {
         </Link>
 
         <div className="flex items-center gap-2 text-xs font-mono text-muted">
-          <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
           <span className="text-muted/80 tracking-wider">SYSTEM SPECIMEN // {project.year}</span>
         </div>
       </div>

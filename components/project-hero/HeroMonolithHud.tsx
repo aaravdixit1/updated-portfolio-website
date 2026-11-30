@@ -26,9 +26,8 @@ export function HeroMonolithHud({ project }: HeroMonolithHudProps) {
           <span className="text-border">·</span>
           <span className="text-muted">{project.year}</span>
           <span className="text-border">·</span>
-          <span className="inline-flex items-center gap-1.5 text-emerald-400">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-            <span>{project.status}</span>
+          <span className="text-emerald-400">
+            {project.status}
           </span>
         </div>
       </div>
